@@ -1,0 +1,11 @@
+{
+    "name": "gutergues/mvc",
+    "description": "MVC Structure",
+    "authors": [
+        {
+            "name": "Gutergues Gomes",
+            "email": "gutergues@gmail.com"
+        }
+    ],
+    "require": {}
+}
