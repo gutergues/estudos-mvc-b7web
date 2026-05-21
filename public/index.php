@@ -7,8 +7,9 @@ require_once(__DIR__ . '/../app/core/functions.php');
 
 require_once(__DIR__ . "/../vendor/autoload.php");
 
+use App\Core\Router;
 
-require_once('../app/core/Router.php');
+//require_once('../app/core/Router.php');
 
 $url = $_GET['url'] ?? '';
 

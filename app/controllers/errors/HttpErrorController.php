@@ -1,8 +1,8 @@
 <?php
 
-//namespace App\Controllers\Erros;
+namespace App\Controllers\Errors;
 
-//use App\Core\Controller;
+use App\Core\Controller;
 
 class HttpErrorController extends Controller
 {

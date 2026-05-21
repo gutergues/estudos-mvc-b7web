@@ -1,7 +1,12 @@
 <?php
 
-require_once('../app/controllers/HomeController.php');
-require_once('../app/controllers/errors/HttpErrorController.php');
+namespace App\Core;
+
+use App\Controllers\HomeController;
+use App\Controllers\Errors\HttpErrorController;
+
+//require_once('../app/controllers/HomeController.php');
+//require_once('../app/controllers/errors/HttpErrorController.php');
 
 class Router {
     public function dispatch($url)
@@ -13,9 +18,11 @@ class Router {
         //$controllerName = $parts[0] ?? 'HomeController';
 
         $controllerName = $parts[0] ?? 'Home';
-        $controllerName = ucfirst($controllerName) . 'Controller';
+        $controllerName = 'App\Controllers\\' . ucfirst($controllerName) . 'Controller';
         
         $actionName = $parts[1] ?? 'index';
+
+        //dd($actionName, $controllerName, $parts, $url);
 
         
         if (!class_exists($controllerName))
@@ -34,6 +41,8 @@ class Router {
         }
 
         $params = array_slice($parts, 2);
+
+        //dd($params);
 
         //var_dump($params);
         //exit;
