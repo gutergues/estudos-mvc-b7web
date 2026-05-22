@@ -18,6 +18,7 @@ class Router {
         //$controllerName = $parts[0] ?? 'HomeController';
 
         $controllerName = $parts[0] ?? 'Home';
+        //dd($controllerName);
         $controllerName = 'App\Controllers\\' . ucfirst($controllerName) . 'Controller';
         
         $actionName = $parts[1] ?? 'index';

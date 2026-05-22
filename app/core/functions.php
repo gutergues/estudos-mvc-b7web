@@ -1,4 +1,6 @@
 <?php
+//dump
+//die
 function dd__($var)
 {
 	echo '<pre style="background-color: #f5f5f5;
